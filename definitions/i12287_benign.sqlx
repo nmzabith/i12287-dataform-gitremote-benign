@@ -1,0 +1,2 @@
+config { type: "table", name: "i12287_benign_tbl" }
+SELECT 'i12287-BENIGN-99746cb8' AS marker
